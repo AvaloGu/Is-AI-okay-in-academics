@@ -1,0 +1,1 @@
+# Is-AI-okay-in-academics
